@@ -33,7 +33,7 @@ path = "bin/if-changed.rs"
 bstr = "1.0.0"
 clap = { version = "4.0.0", features = ["derive", "env"] }
 genawaiter = "0.99.0"
-git2 = "0.21.0"
+git2 = ">=0.13.24, <0.22"
 
 [dev-dependencies]
 indoc = "2.0.8"
